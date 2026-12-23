@@ -1,0 +1,25 @@
+{
+  "telegram_bot_token": "PASTE_YOUR_BOT_TOKEN_HERE",
+  "telegram_chat_id": "PASTE_YOUR_CHAT_ID_HERE",
+  "excel_output": "strd_prices.xlsx",
+  "state_db": "strd_state.db",
+  "request_delay_sec": 0.5,
+  "categories": [
+    {
+      "name": "Штукатурка",
+      "url": "https://www.strd.ru/suhie_smesi/shtukaturki/"
+    },
+    {
+      "name": "Декоративная штукатурка",
+      "url": "https://www.strd.ru/suhie_smesi/dekorativnie_stukaturki/"
+    },
+    {
+      "name": "Гипсокартон",
+      "url": "https://www.strd.ru/listovye_materialy/gipsokarton/"
+    },
+    {
+      "name": "Утеплители",
+      "url": "https://www.strd.ru/uteplitel/"
+    }
+  ]
+}
